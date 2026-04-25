@@ -89,12 +89,12 @@ EMAIL_PASS=your_gmail_app_password
 - `GET /` - Get user activity log
 
 ## 📁 Project Structure
+
+```text
 hiretrack-backend/
-│
 ├── config/
 │   ├── db.js                    # MongoDB connection
 │   └── passport.js              # Google OAuth strategy
-│
 ├── controllers/
 │   ├── authController.js        # Authentication logic
 │   ├── resumeController.js      # Resume upload & parsing
@@ -102,11 +102,9 @@ hiretrack-backend/
 │   ├── applicationController.js # Application CRUD
 │   ├── offerController.js       # Offer management
 │   └── activityController.js    # Activity logging
-│
 ├── middleware/
 │   ├── auth.js                  # JWT protection & authorization
 │   └── upload.js                # Multer file upload config
-│
 ├── models/
 │   ├── User.js                  # User schema
 │   ├── Resume.js                # Resume schema
@@ -114,7 +112,6 @@ hiretrack-backend/
 │   ├── Application.js           # Application schema
 │   ├── Offer.js                 # Offer schema
 │   └── Activity.js              # Activity log schema
-│
 ├── routes/
 │   ├── authRoutes.js            # Auth endpoints
 │   ├── resumeRoutes.js          # Resume endpoints
@@ -122,19 +119,15 @@ hiretrack-backend/
 │   ├── applicationRoutes.js     # Application endpoints
 │   ├── offerRoutes.js           # Offer endpoints
 │   └── activityRoutes.js        # Activity endpoints
-│
 ├── services/
 │   ├── aiService.js             # Gemini AI integration
 │   ├── jobService.js            # JSearch API & normalization
 │   ├── matchService.js          # Fuzzy skill matching
 │   └── emailService.js          # Email templates & sending
-│
 ├── utils/
 │   ├── pdfParser.js             # PDF text extraction
 │   └── cronJobs.js              # Scheduled notifications
-│
 ├── uploads/                     # Temporary file storage
-│
 ├── .env                         # Environment variables (git-ignored)
 ├── .env.example                 # Environment template
 ├── .gitignore                   # Git ignore rules
@@ -142,7 +135,7 @@ hiretrack-backend/
 ├── package-lock.json            # Locked dependency versions
 ├── README.md                    # Project documentation
 └── server.js                    # Application entry point
-
+```
 
 ## 🧪 Scripts
 
